@@ -3,14 +3,16 @@
   "subdomain_tunnel_url": "https://espetinhodupezao.nexusistemas.app.br",
   "custom_domain": "https://espetinhodupezao.nexusistemas.app.br",
   "store_slug": "espetinhodupezao",
-  "lan_url": "http://192.168.18.157:8080",
-  "lan_no_port_url": "http://192.168.18.157",
-  "lan_ip": "192.168.18.157",
+  "lan_url": "http://192.168.18.29:8080",
+  "lan_no_port_url": "http://192.168.18.29",
+  "lan_ip": "192.168.18.29",
   "lan_ips": [
-    "192.168.18.157"
+    "192.168.18.29",
+    "192.168.18.53"
   ],
   "lan_urls": [
-    "http://192.168.18.157:8080"
+    "http://192.168.18.29:8080",
+    "http://192.168.18.53:8080"
   ],
   "hostname_url": "http://gui:8080",
   "cardapio_fixed_url": "https://espetinhodupezao.nexusistemas.app.br/cardapio",
@@ -22,5 +24,5 @@
   "apk_direct_url": "https://raw.githubusercontent.com/nexusistemas/nexusistemas.github.io/main/NexuSistemas-SuperApp.apk",
   "apk_version_code": 184,
   "apk_version_name": "10.6.15",
-  "updated_at": "2026-12-01T09:41:45-03:00"
+  "updated_at": "2026-12-01T09:51:45-03:00"
 }
