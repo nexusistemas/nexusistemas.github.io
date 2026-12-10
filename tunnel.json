@@ -1,5 +1,5 @@
 {
-  "tunnel_url": "https://teste.nexusistemas.app.br",
+  "tunnel_url": "https://cozinha.exemplo.app.br",
   "subdomain_tunnel_url": "https://teste.nexusistemas.app.br",
   "custom_domain": "https://teste.nexusistemas.app.br",
   "store_slug": "teste",
@@ -22,5 +22,5 @@
   "apk_direct_url": "https://raw.githubusercontent.com/nexusistemas/nexusistemas.github.io/main/NexuSistemas-SuperApp.apk",
   "apk_version_code": 335,
   "apk_version_name": "10.6.125",
-  "updated_at": "2026-12-10T01:23:29-03:00"
+  "updated_at": "2026-12-10T01:23:39-03:00"
 }
