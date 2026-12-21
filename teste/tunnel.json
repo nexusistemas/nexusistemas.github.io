@@ -1,5 +1,5 @@
 {
-  "tunnel_url": "https://draft-groups-indication-asks.trycloudflare.com",
+  "tunnel_url": "https://unlock-temperature-means-andreas.trycloudflare.com",
   "subdomain_tunnel_url": "https://teste.nexusistemas.app.br",
   "custom_domain": "https://teste.nexusistemas.app.br",
   "store_slug": "teste",
@@ -22,5 +22,5 @@
   "apk_direct_url": "https://raw.githubusercontent.com/nexusistemas/nexusistemas.github.io/main/NexuSistemas-SuperApp.apk",
   "apk_version_code": 422,
   "apk_version_name": "10.7.51",
-  "updated_at": "2026-12-21T16:12:56-03:00"
+  "updated_at": "2026-12-21T16:13:29-03:00"
 }
